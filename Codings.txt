@@ -1,0 +1,1108 @@
+Arithmetic Op
+
+#include<stdio.h>
+int main(){
+    int a=10,b=3;
+    int A,S,M,MOD;
+    float D;
+    A=a+b;
+    S=a-b;
+    M=a*b;
+    MOD=a%b;
+    D=a/b;
+
+    printf("%d+%d=%d\n",a,b,A);
+    printf("%d-%d=%d\n",a,b,S);
+    printf("%d*%d=%d\n",a,b,M);
+    printf("%d%%%d=%d\n",a,b,MOD);
+    printf("%d/%d=%.2f\n",a,b,D);
+}
+
+
+
+Relational Op
+
+#include<stdio.h>
+int main(){
+    int a=10,b=5;
+    printf("a==b: %d\n",a==b);
+    printf("a!=b: %d\n",a!=b);
+    printf("a>b: %d\n",a>b);
+    printf("a<b: %d\n",a<b);
+    printf("a>=b: %d\n",a>=b);
+    printf("a<=b: %d\n",a<=b);
+}
+
+
+
+Logical Op
+
+#include<stdio.h>
+int main(){
+    int a=10,b=5,c=0;
+    printf("(a>0)&&(b>0)=%d\n",(a>0)&&(b>0));
+    printf("(a>0)&&(c>0)=%d\n",(a>0)&&(c>0));
+    printf("\n(a>0)||(b>0)=%d\n",(a|b));
+    printf("(a>0)||(c>0)=%d\n",(a>0)||(c>0));
+    printf("\n!(a>0)=%d\n",!(a>0));
+}
+
+
+
+Bitwise Op
+
+#include<stdio.h>
+int  main(){
+    int a=10,b=5;
+    printf("LOGICAL AND:\n");
+    printf("(a&b)=%d\n",a&b);
+    printf("LOGICAL OR:\n");
+    printf("(a|b)=%d\n",a|b);
+    printf("LOGICAL XOR:\n");
+    printf("(a^b)=%d\n",a^b);
+    printf("LOGICAL Left shift:\n");
+    printf("(a<<1)=%d\n",a<<1);
+    printf("LOGICAL Right shift:\n");
+    printf("(a>>1)=%d\n",a>>1);
+    printf("LOGICAL NOT:\n");
+    printf("(~a)=%d\n",~a);
+}
+
+
+
+If else condition
+
+#include<stdio.h>
+void main(){
+    int a=10,b=20,c=30;
+    if((a>b)&&(a>c)){
+        printf("a is bigger");
+    }
+    else if((b>a)&&(b>c)){
+         printf("b is bigger");
+    }
+   else if((b>a)&&(b<c)){
+       printf("b is bigger than a but smaller than c");
+   }
+   else if((a<b)&&(a<c)){
+       printf("a is smaller");
+   } 
+    else{
+         printf("c is bigger");
+    }
+}
+
+
+Nested if else 
+
+#include<stdio.h>
+void main(){
+    int a=10,b=5,c=20;
+    if(a>b&&a>c){
+        printf("a is greater");
+    
+    if(b>c){
+        printf("\nb is 2nd greater");
+        printf("\nc is lowest");
+    }
+    else if(c>b){
+        printf("\nc is 2nd greater");
+        printf("\nb is lowest");
+    }
+    }
+    if(b>a&&b>c){
+        printf("b is greater");
+    
+    if(a>c){
+        printf("\na is 2nd greater");
+        printf("\nc is lowest");
+    }
+    else if(c>a){
+        printf("\nc is 2nd greater");
+        printf("\na is lowest");
+    }
+    }
+    else if(c>a&&c>b){
+        printf("c is greater");
+    
+    if(a>b){
+        printf("\na is 2nd greater");
+        printf("\nb is lowest");
+    }
+    else if(b>a){
+        printf("\nb is 2nd greater");
+        printf("\na is lowest");
+    }
+}
+}
+
+
+Nested if else with 4 numbers
+
+#include<stdio.h>
+void main(){
+    int a=100,b=150,c=20,d=30;
+    if(a>b&&a>c&&a>d){
+        printf("a is greater");
+    
+    if(b>c&&b>d){
+        printf("\nb is 2nd greater");
+    
+        if(c>d){
+            printf("\nc is 3rd greater");
+            printf("\nd is lowest");
+        }
+            else if(d>c){
+                printf("\nd is 3rd greater");
+                printf("\nc is lowest");
+            }
+    }
+    else if(c>d&&c>b){
+        printf("\nc is 2nd greater");
+    
+         if(b>d){
+            printf("\nb is 3rd greater");
+            printf("\nd is lowest");
+        }
+            else if(d>b){
+                printf("\nd is 3rd greater");
+                printf("\nb is lowest");
+            }
+    }
+        else if(d>c&&d>b){
+            printf("\nd is 2nd greater");
+        
+         if(c>b){
+            printf("\nc is 3rd greater");
+            printf("\nb is lowest");
+        }
+            else if(b>c){
+                printf("\nb is 3rd greater");
+                printf("\nc is lowest");
+            }
+        }
+    }
+     if(b>a&&b>c&&b>d){
+        printf("b is greater");
+    
+    if(a>c&&a>d){
+        printf("\na is 2nd greater");
+    
+        if(c>d){
+            printf("\nc is 3rd greater");
+            printf("\nd is lowest");
+        }
+            else if(d>c){
+                printf("\nd is 3rd greater");
+                printf("\nc is lowest");
+            }
+    }
+    else if(c>d&&c>a){
+        printf("\nc is 2nd greater");
+    
+         if(a>d){
+            printf("\na is 3rd greater");
+            printf("\nd is lowest");
+        }
+            else if(d>a){
+                printf("\nd is 3rd greater");
+                printf("\na is lowest");
+            }
+    }
+        else if(d>c&&d>a){
+            printf("\nd is 2nd greater");
+        
+         if(c>a){
+            printf("\nc is 3rd greater");
+            printf("\na is lowest");
+        }
+            else if(a>c){
+                printf("\na is 3rd greater");
+                printf("\nc is lowest");
+            }
+        }
+    }
+     if(c>a&&c>b&&c>d){
+        printf("c is greater");
+    
+    if(b>a&&b>d){
+        printf("\nb is 2nd greater");
+    
+        if(a>d){
+            printf("\na is 3rd greater");
+            printf("\nd is lowest");
+        }
+            else if(d>a){
+                printf("\nd is 3rd greater");
+                printf("\na is lowest");
+            }
+    }
+    else if(a>d&&a>b){
+        printf("\na is 2nd greater");
+    
+         if(b>d){
+            printf("\nb is 3rd greater");
+            printf("\nd is lowest");
+        }
+            else if(d>b){
+                printf("\nd is 3rd greater");
+                printf("\nb is lowest");
+            }
+    }
+        else if(d>a&&d>b){
+            printf("\nd is 2nd greater");
+        
+         if(a>b){
+            printf("\na is 3rd greater");
+            printf("\nb is lowest");
+        }
+            else if(b>a){
+                printf("\nb is 3rd greater");
+                printf("\na is lowest");
+            }
+        }
+    }
+     if(d>a&&d>b&&d>c){
+        printf("d is greater");
+    
+    if(b>c&&b>a){
+        printf("\nb is 2nd greater");
+    
+        if(c>a){
+            printf("\nc is 3rd greater");
+            printf("\na is lowest");
+        }
+            else if(a>c){
+                printf("\na is 3rd greater");
+                printf("\nc is lowest");
+            }
+    }
+    else if(c>a&&c>b){
+        printf("\nc is 2nd greater");
+    
+         if(b>a){
+            printf("\nb is 3rd greater");
+            printf("\na is lowest");
+        }
+            else if(a>b){
+                printf("\na is 3rd greater");
+                printf("\nb is lowest");
+            }
+    }
+        else if(a>c&&a>b){
+            printf("\na is 2nd greater");
+        
+         if(c>b){
+            printf("\nc is 3rd greater");
+            printf("\nb is lowest");
+        }
+            else if(b>c){
+                printf("\nb is 3rd greater");
+                printf("\nc is lowest");
+            }
+        }
+    }
+}
+
+
+
+
+if else with 5 numbers
+
+#include<stdio.h>
+void main(){
+    int a=5,b=4,c=6,d=8,e=10;
+    if(a>b&&a>c&&a>d&&a>e){
+        printf("a is greatest");
+    if(b>c&&b>d&&b>e){
+        printf("\nb is 2nd greatest");
+        if(c>d&&c>e){
+            printf("\nc is 3rd greater");
+            if(d>e){
+                printf("\nd is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>d){
+                printf("\ne is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+         if(d>c&&d>e){
+            printf("\nd is 3rd greater");
+            if(c>e){
+                printf("\nc is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>c){
+                printf("\ne is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+         if(e>c&&e>d){
+            printf("\ne is 3rd greater");
+            if(d>c){
+                printf("\nd is 4th greater");
+                printf("\nc is lowest");
+            }
+                else if(c>d){
+                printf("\nc is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        }
+        if(c>b&&c>d&&c>e){
+        printf("\nc is 2nd greatest");
+        if(b>d&&b>e){
+            printf("\nb is 3rd greater");
+            if(d>e){
+                printf("\nd is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>d){
+                printf("\ne is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+            if(d>b&&d>e){
+            printf("\nd is 3rd greater");
+            if(b>e){
+                printf("\nb is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>b){
+                printf("\ne is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+         if(e>c&&e>d){
+            printf("\ne is 3rd greater");
+            if(d>c){
+                printf("\nd is 4th greater");
+                printf("\nc is lowest");
+            }
+                else if(c>d){
+                printf("\nc is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        }
+        if(d>b&&d>c&&d>e){
+        printf("\nd is 2nd greatest");
+        if(b>c&&b>e){
+            printf("\nb is 3rd greater");
+            if(c>e){
+                printf("\nc is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>c){
+                printf("\ne is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+            if(c>b&&c>e){
+            printf("\nc is 3rd greater");
+            if(b>e){
+                printf("\nb is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>b){
+                printf("\ne is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+         if(e>c&&e>b){
+            printf("\ne is 3rd greater");
+            if(b>c){
+                printf("\nb is 4th greater");
+                printf("\nc is lowest");
+            }
+                else if(c>b){
+                printf("\nc is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+        }
+        if(e>b&&e>c&&e>d){
+        printf("\ne is 2nd greatest");
+        if(b>d&&b>c){
+            printf("\nb is 3rd greater");
+            if(d>c){
+                printf("\nd is 4th greater");
+                printf("\nc is lowest");
+            }
+                else if(c>d){
+                printf("\nc is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+            if(d>c&&d>b){
+            printf("\nd is 3rd greater");
+            if(c>b){
+                printf("\nc is 4th greater");
+                printf("\nb is lowest");
+            }
+                else if(b>c){
+                printf("\nb is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+         if(c>b&&c>d){
+            printf("\nc is 3rd greater");
+            if(d>b){
+                printf("\nd is 4th greater");
+                printf("\nb is lowest");
+            }
+                else if(b>d){
+                printf("\nb is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        }
+    }
+     if(b>a&&b>c&&b>d&&b>e){
+        printf("b is greatest");
+    if(a>c&&a>d&&a>e){
+        printf("\na is 2nd greatest");
+        if(c>d&&c>e){
+            printf("\nc is 3rd greater");
+            if(d>e){
+                printf("\nd is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>d){
+                printf("\ne is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        if(d>c&&d>e){
+            printf("\nd is 3rd greater");
+            if(c>e){
+                printf("\nc is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>c){
+                printf("\ne is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        if(e>c&&e>d){
+            printf("\ne is 3rd greater");
+            if(d>c){
+                printf("\nd is 4th greater");
+                printf("\nc is lowest");
+            }
+                else if(c>d){
+                printf("\nc is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        }
+        if(c>a&&c>d&&c>e){
+        printf("\nc is 2nd greatest");
+        if(a>d&&a>e){
+            printf("\na is 3rd greater");
+            if(d>e){
+                printf("\nd is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>d){
+                printf("\ne is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+                    if(d>a&&d>e){
+            printf("\nd is 3rd greater");
+            if(a>e){
+                printf("\na is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>a){
+                printf("\ne is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        if(e>a&&e>d){
+            printf("\ne is 3rd greater");
+            if(d>a){
+                printf("\nd is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>d){
+                printf("\na is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        }
+        if(d>a&&d>c&&d>e){
+        printf("\nd is 2nd greatest");
+        if(a>c&&a>e){
+            printf("\na is 3rd greater");
+            if(c>e){
+                printf("\nc is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>c){
+                printf("\ne is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+                    if(c>a&&c>e){
+            printf("\nc is 3rd greater");
+            if(a>e){
+                printf("\na is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>a){
+                printf("\ne is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        if(e>c&&e>a){
+            printf("\ne is 3rd greater");
+            if(a>c){
+                printf("\na is 4th greater");
+                printf("\nc is lowest");
+            }
+                else if(c>a){
+                printf("\nc is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        }
+        if(e>a&&e>c&&e>d){
+        printf("\ne is 2nd greatest");
+        if(a>d&&a>c){
+            printf("\na is 3rd greater");
+            if(d>c){
+                printf("\nd is 4th greater");
+                printf("\nc is lowest");
+            }
+                else if(c>d){
+                printf("\nc is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+                    if(d>c&&d>a){
+            printf("\nd is 3rd greater");
+            if(c>a){
+                printf("\nc is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>c){
+                printf("\na is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        if(c>a&&c>d){
+            printf("\nc is 3rd greater");
+            if(d>a){
+                printf("\nd is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>d){
+                printf("\na is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        }
+    }
+     if(c>a&&c>b&&c>d&&c>e){
+        printf("c is greatest");
+    if(a>b&&a>d&&a>e){
+        printf("\na is 2nd greatest");
+        if(b>d&&b>e){
+            printf("\nb is 3rd greater");
+            if(d>e){
+                printf("\nd is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>d){
+                printf("\ne is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        if(d>b&&d>e){
+            printf("\nd is 3rd greater");
+            if(b>e){
+                printf("\nb is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>b){
+                printf("\ne is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+        if(e>d&&e>b){
+            printf("\ne is 3rd greater");
+            if(d>b){
+                printf("\nd is 4th greater");
+                printf("\nb is lowest");
+            }
+                else if(b>d){
+                printf("\nb is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        }
+        if(b>a&&b>d&&b>e){
+        printf("\nb is 2nd greatest");
+        if(a>d&&a>e){
+            printf("\na is 3rd greater");
+            if(d>e){
+                printf("\nd is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>d){
+                printf("\ne is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+            if(d>a&&d>e){
+            printf("\nd is 3rd greater");
+            if(a>e){
+                printf("\na is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>a){
+                printf("\ne is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        if(e>d&&e>a){
+            printf("\ne is 3rd greater");
+            if(d>a){
+                printf("\nd is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>d){
+                printf("\na is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        }
+        if(d>b&&d>a&&d>e){
+        printf("\nd is 2nd greatest");
+        if(a>b&&a>e){
+            printf("\na is 3rd greater");
+            if(b>e){
+                printf("\nb is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>b){
+                printf("\ne is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+            if(b>a&&b>e){
+            printf("\nb is 3rd greater");
+            if(a>e){
+                printf("\na is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>a){
+                printf("\ne is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        if(e>a&&e>b){
+            printf("\ne is 3rd greater");
+            if(a>b){
+                printf("\na is 4th greater");
+                printf("\nb is lowest");
+            }
+                else if(b>a){
+                printf("\nb is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        }
+        if(e>a&&e>b&&e>d){
+        printf("\ne is 2nd greatest");
+        if(a>b&&a>d){
+            printf("\na is 3rd greater");
+            if(b>d){
+                printf("\nb is 4th greater");
+                printf("\nd is lowest");
+            }
+                else if(d>b){
+                printf("\nd is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+            if(d>b&&d>a){
+            printf("\nd is 3rd greater");
+            if(b>a){
+                printf("\nb is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>b){
+                printf("\na is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+        if(b>d&&b>a){
+            printf("\nb is 3rd greater");
+            if(d>a){
+                printf("\nd is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>d){
+                printf("\na is 4th greater");
+                printf("\nd is lowest");
+                }
+            }
+        }
+    }
+     if(d>a&&d>b&&d>c&&d>e){
+        printf("d is greatest");
+    if(a>b&&a>c&&a>e){
+        printf("\na is 2nd greatest");
+        if(b>c&&b>e){
+            printf("\nb is 3rd greater");
+            if(c>e){
+                printf("\nc is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>c){
+                printf("\ne is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        if(c>b&&c>e){
+            printf("\nc is 3rd greater");
+            if(b>e){
+                printf("\nb is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>b){
+                printf("\ne is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+        if(e>b&&e>c){
+            printf("\ne is 3rd greater");
+            if(c>b){
+                printf("\nc is 4th greater");
+                printf("\nb is lowest");
+            }
+                else if(b>c){
+                printf("\nb is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        }
+        if(b>a&&b>c&&b>e){
+        printf("\nb is 2nd greatest");
+        if(a>c&&a>e){
+            printf("\na is 3rd greater");
+            if(c>e){
+                printf("\nc is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>c){
+                printf("\ne is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+             if(c>a&&c>e){
+            printf("\nc is 3rd greater");
+            if(a>e){
+                printf("\na is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>a){
+                printf("\ne is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        if(e>a&&e>c){
+            printf("\ne is 3rd greater");
+            if(c>a){
+                printf("\nc is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>c){
+                printf("\na is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        }
+        if(c>a&&c>b&&c>e){
+        printf("\nc is 2nd greatest");
+        if(a>b&&a>e){
+            printf("\na is 3rd greater");
+            if(b>e){
+                printf("\nb is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>b){
+                printf("\ne is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+             if(b>a&&b>e){
+            printf("\nb is 3rd greater");
+            if(a>e){
+                printf("\na is 4th greater");
+                printf("\ne is lowest");
+            }
+                else if(e>a){
+                printf("\ne is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        if(e>b&&e>a){
+            printf("\ne is 3rd greater");
+            if(a>b){
+                printf("\na is 4th greater");
+                printf("\nb is lowest");
+            }
+                else if(b>a){
+                printf("\nb is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        }
+        if(e>a&&e>b&&e>c){
+        printf("\ne is 2nd greatest");
+        if(a>b&&a>c){
+            printf("\na is 3rd greater");
+            if(b>c){
+                printf("\nb is 4th greater");
+                printf("\nc is lowest");
+            }
+                else if(c>b){
+                printf("\nc is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+             if(c>b&&c>a){
+            printf("\nc is 3rd greater");
+            if(b>a){
+                printf("\nb is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>b){
+                printf("\na is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+        if(b>a&&b>c){
+            printf("\nb is 3rd greater");
+            if(c>a){
+                printf("\nc is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>c){
+                printf("\na is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        }
+    }
+     if(e>a&&e>b&&e>c&&e>d){
+        printf("e is greatest");
+    if(a>b&&a>c&&a>d){
+        printf("\na is 2nd greatest");
+        if(b>c&&b>d){
+            printf("\nb is 3rd greater");
+            if(c>d){
+                printf("\nc is 4th greater");
+                printf("\nd is lowest");
+            }
+                else if(d>c){
+                printf("\nd is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        if(c>b&&c>d){
+            printf("\nc is 3rd greater");
+            if(b>d){
+                printf("\nb is 4th greater");
+                printf("\nd is lowest");
+            }
+                else if(d>b){
+                printf("\nd is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+        if(d>c&&d>b){
+            printf("\nd is 3rd greater");
+            if(c>b){
+                printf("\nc is 4th greater");
+                printf("\nb is lowest");
+            }
+                else if(b>c){
+                printf("\nb is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        }
+        if(b>a&&b>c&&b>d){
+        printf("\nb is 2nd greatest");
+        if(a>c&&a>d){
+            printf("\na is 3rd greater");
+            if(c>d){
+                printf("\nc is 4th greater");
+                printf("\nd is lowest");
+            }
+                else if(d>c){
+                printf("\nd is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+            if(c>a&&c>d){
+            printf("\nc is 3rd greater");
+            if(a>d){
+                printf("\na is 4th greater");
+                printf("\nd is lowest");
+            }
+                else if(d>a){
+                printf("\nd is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        if(d>c&&d>a){
+            printf("\nd is 3rd greater");
+            if(c>a){
+                printf("\nc is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>c){
+                printf("\na is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        }
+        if(c>a&&c>b&&c>d){
+        printf("\nc is 2nd greatest");
+        if(a>b&&a>d){
+            printf("\na is 3rd greater");
+            if(b>d){
+                printf("\nb is 4th greater");
+                printf("\nd is lowest");
+            }
+                else if(d>b){
+                printf("\nd is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+            if(b>a&&b>d){
+            printf("\nb is 3rd greater");
+            if(a>d){
+                printf("\na is 4th greater");
+                printf("\nd is lowest");
+            }
+                else if(d>a){
+                printf("\nd is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        if(d>a&&d>b){
+            printf("\nd is 3rd greater");
+            if(a>b){
+                printf("\na is 4th greater");
+                printf("\nb is lowest");
+            }
+                else if(b>a){
+                printf("\nb is 4th greater");
+                printf("\na is lowest");
+                }
+            }
+        }
+        if(d>a&&d>b&&d>c){
+        printf("\nd is 2nd greatest");
+        if(a>b&&a>c){
+            printf("\na is 3rd greater");
+            if(b>c){
+                printf("\nb is 4th greater");
+                printf("\nc is lowest");
+            }
+                else if(c>b){
+                printf("\nc is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+            if(c>b&&c>a){
+            printf("\nc is 3rd greater");
+            if(b>a){
+                printf("\nb is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>b){
+                printf("\na is 4th greater");
+                printf("\nb is lowest");
+                }
+            }
+        if(b>c&&b>a){
+            printf("\nb is 3rd greater");
+            if(c>a){
+                printf("\nc is 4th greater");
+                printf("\na is lowest");
+            }
+                else if(a>c){
+                printf("\na is 4th greater");
+                printf("\nc is lowest");
+                }
+            }
+        }
+    }
+}
+
+
+
+
+For loop (prime numbers)
+
+#include<stdio.h>
+void main(){
+    int i,num,count=0;
+    printf("Enter a number: \n");
+    scanf("%d",&num);
+    for(i=1;i<=num;i++){
+        if(num%i==0){
+            count++;
+        }
+    }
+    if(count==2){
+        printf("^--> It is a prime number");
+    }
+    else{
+        printf("^--> It is not a prime number");
+    }
+}
+
+
+
+
+Switch case statements
+
+
+#include<stdio.h>
+void main(){
+    int choice;
+    printf("Enter a number from (1-6) for the motivation of the day: ");
+    scanf("%d",&choice);
+    switch(choice){
+        case 1:
+        printf("All is well");
+        break;
+        case 2:
+        printf("Chase your dreams");
+        break;
+        case 3:
+        printf("Believe in yourself");
+        break;
+        case 4:
+        printf("You can You will");
+        break;
+        case 5:
+        printf("Keep Smiling");
+        break;
+        case 6:
+        printf("Have a Beautiful day");
+        break;
+        default:
+        printf("Please open your eyes and see what is mentioned after 'Enter a number'");
+    }
+    }
